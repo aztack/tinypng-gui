@@ -1,0 +1,39 @@
+{
+  "lang": "en",
+  "scopes": [
+    {
+      "name": "lock",
+      "patterns": ["Cargo.lock"]
+    },
+    {
+      "name": "agents",
+      "patterns": [".agents/"]
+    },
+    {
+      "name": "openspec",
+      "patterns": ["openspec/"]
+    },
+    {
+      "name": "core",
+      "patterns": ["src-tauri/src/core/"]
+    },
+    {
+      "name": "tauri",
+      "patterns": ["src-tauri/"]
+    },
+    {
+      "name": "ui",
+      "patterns": ["src/"]
+    }
+  ],
+  "order": [
+    "global",
+    "agents",
+    "openspec",
+    "core",
+    "tauri",
+    "ui",
+    "docs",
+    "lock"
+  ]
+}
