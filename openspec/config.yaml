@@ -1,0 +1,14 @@
+schema: spec-driven
+context: |
+  Project: tinypng-gui — cross-platform (macOS & Windows) desktop GUI for batch-compressing AVIF, WebP, PNG, and JPEG images via TinyPNG.
+  Stack: Tauri v2 (Rust backend with reqwest/tokio/md-5/regex) + React 19 + TypeScript + Vite + Tailwind CSS v4 + shadcn/ui (Radix UI primitives) + Lucide Icons.
+  Layout: Classic Workbench (toolbar + drop strip + batch queue table + right docked inspector with Before/After compare & compression settings tabs + bottom status bar).
+  Parity reference: sibling repository ../tinypng-cli (endpoint, headers, extensions, glob, .gitignore, .tinypng-cache.json v1/legacy compatibility, retry backoff, atomic temp-file writes).
+  Key GUI differences from CLI: explicit baseDir per dropped source instead of cwd, two-phase scan preview, safe default outputMode=output-dir, live per-file progress & byte deltas, CancellationToken cancellation.
+rules:
+  proposal:
+    - Keep capabilities focused and aligned with the Rust core / Tauri IPC / React workbench boundaries.
+  specs:
+    - Every requirement must use normative SHALL/MUST language and include at least one testable #### Scenario.
+  tasks:
+    - Order tasks by dependency (Rust core -> Tauri IPC & preview protocol -> React Tailwind/shadcn workbench -> verification).
