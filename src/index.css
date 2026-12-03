@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+  --bg: #f4f6f8;
+  --surface: #ffffff;
+  --surface-subtle: #f8fafc;
+  --surface-muted: #eef2f6;
+  --border: #dde3ea;
+  --border-strong: #c6d0dc;
+  --fg: #18202c;
+  --fg-secondary: #4d5b6e;
+  --fg-muted: #6b788b;
+  --brand: #5ca922;
+  --brand-hover: #4f941c;
+  --brand-soft: rgba(92, 169, 34, 0.12);
+  --ok: #2e7d1e;
+  --ok-soft: rgba(46, 125, 30, 0.12);
+  --info: #1d66c2;
+  --info-soft: rgba(29, 102, 194, 0.12);
+  --warn: #a15c07;
+  --warn-soft: rgba(161, 92, 7, 0.12);
+  --err: #c43131;
+  --err-soft: rgba(196, 49, 49, 0.12);
+  --checker-a: #e8edf2;
+  --checker-b: #f8fafc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171c;
+    --surface: #1c2028;
+    --surface-subtle: #222732;
+    --surface-muted: #2b313e;
+    --border: #2e3543;
+    --border-strong: #3f485a;
+    --fg: #edf1f7;
+    --fg-secondary: #a6b2c4;
+    --fg-muted: #8390a3;
+    --brand: #6cc22b;
+    --brand-hover: #5db21e;
+    --brand-soft: rgba(108, 194, 43, 0.16);
+    --ok: #79d257;
+    --ok-soft: rgba(121, 210, 87, 0.16);
+    --info: #6eb0ff;
+    --info-soft: rgba(110, 176, 255, 0.16);
+    --warn: #f5b949;
+    --warn-soft: rgba(245, 185, 73, 0.16);
+    --err: #ff7b7b;
+    --err-soft: rgba(255, 123, 123, 0.16);
+    --checker-a: #242a35;
+    --checker-b: #1c2028;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-muted: var(--surface-muted);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-fg: var(--fg);
+  --color-fg-secondary: var(--fg-secondary);
+  --color-fg-muted: var(--fg-muted);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-soft: var(--brand-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-err: var(--err);
+  --color-err-soft: var(--err-soft);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+.checkerboard-bg {
+  background-color: var(--checker-b);
+  background-image:
+    linear-gradient(45deg, var(--checker-a) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--checker-a) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--checker-a) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--checker-a) 75%);
+  background-size: 14px 14px;
+  background-position: 0 0, 0 7px, 7px -7px, -7px 0;
+}
