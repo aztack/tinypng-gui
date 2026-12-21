@@ -50,6 +50,16 @@ Every setting maps directly to `tinypng-cli` options and is persisted in your OS
 
 ## Getting Started
 
+### Download Prebuilt Release
+
+Download the latest installer from the [GitHub Releases](https://github.com/aztack/tinypng-gui/releases) page.
+
+- **macOS**: Open the `.dmg` and drag **TinyPNG.app** into **Applications**. Because prebuilt releases are ad-hoc signed without Apple notarization, macOS Gatekeeper may block the first launch with a damaged-app warning; clear the download quarantine flag once:
+
+```bash
+xattr -cr /Applications/TinyPNG.app
+```
+
 ### Prerequisites
 
 - **Node.js** `>= 20` (with `npm`)
